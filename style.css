@@ -1,0 +1,75 @@
+label, input {
+    display: block;
+}
+label {
+    margin-bottom: 10px;
+}
+input {
+    width: 500px;
+    margin-bottom: 25px;
+}
+input[type=submit] {
+    width: 200px;
+    font-size: 15px;
+}
+input[type=text] {
+    border: 2px solid black;
+    font-size: 24px;
+    padding: 7px;
+}
+
+input[type=email], [type=date] {
+    border: 2px solid black;
+    font-size: 14px;
+    padding: 7px;
+}
+
+.Form {
+    width: 1890px;
+    margin: 0 auto 0 auto;
+}
+
+.footer p {
+    color: whitesmoke;
+    text-align: center;
+    font-weight: bold;
+    font-size: 12px;
+    font-style: italic;
+    text-transform: uppercase;
+    background-color: black;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+body {
+    font-family: Helvetica, Arial, "Times New Roman", sans-serif;
+    background-color: gray;
+}
+
+input[type=checkbox], label[for=sesso-m], label[for=sesso-f] {
+    display: inline;
+    width: 15px;
+}
+body {
+    background-color: gray;
+    background-image: url(../../Downloads/Protezione-dei-dati-consapevolezza.jpg);
+    background-position: top left;
+    background-repeat: repeat;
+    background-size: 10%;
+}
+
+.main-content {
+    background-color: gray;
+}
+
+.main-content p {
+    line-height: 16px;
+}
+.main-content {
+    width: 500px;
+    padding: 20px 20px 20px 20px;
+    border: 1px solid #dddddd;
+    margin: 30px auto 0 auto;
+}
